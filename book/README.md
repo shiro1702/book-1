@@ -5,9 +5,10 @@
 **Источники brainstorm:**
 
 - [doc/brainstorm/старт.md](../doc/brainstorm/старт.md) — сюжет, персонажи, Харман  
-- [doc/brainstorm/второй слой.md](../doc/brainstorm/второй%20слой.md) — биология, классы, политика, арка Марка  
+- [doc/brainstorm/второй слой.md](../doc/brainstorm/второй%20слой.md) — биология, классы, политика  
+- [doc/brainstorm/третий слой.md](../doc/brainstorm/третий%20слой.md) — подделка, феномен, сцены пробуждения, субплоты  
 
-**Канон v1.2:** см. [00_Project/changelog.md](00_Project/changelog.md)
+**Канон v1.3.1:** см. [00_Project/changelog.md](00_Project/changelog.md)
 
 ## Структура
 
